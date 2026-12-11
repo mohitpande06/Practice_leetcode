@@ -12,6 +12,7 @@ Practice Questions from Leetcode
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/mohitpande06/Practice_leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -44,4 +45,12 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohitpande06/Practice_leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/mohitpande06/Practice_leetcode/tree/main/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/mohitpande06/Practice_leetcode/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
