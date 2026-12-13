@@ -20,6 +20,7 @@ Practice Questions from Leetcode
 | [0005-longest-palindromic-substring](https://github.com/mohitpande06/Practice_leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/mohitpande06/Practice_leetcode/tree/main/0006-zigzag-conversion/) | Medium |
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/mohitpande06/Practice_leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Array
 | Problem Name | Difficulty |
