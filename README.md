@@ -27,6 +27,7 @@ Practice Questions from Leetcode
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mohitpande06/Practice_leetcode/tree/main/0001-two-sum/) | Easy |
 | [1929-concatenation-of-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -42,6 +43,7 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohitpande06/Practice_leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,4 +56,8 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/mohitpande06/Practice_leetcode/tree/main/0002-add-two-numbers/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 <!---LeetCode Topics End-->
