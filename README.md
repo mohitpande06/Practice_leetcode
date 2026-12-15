@@ -27,6 +27,7 @@ Practice Questions from Leetcode
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mohitpande06/Practice_leetcode/tree/main/0001-two-sum/) | Easy |
 | [1929-concatenation-of-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/mohitpande06/Practice_leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Simulation
@@ -59,5 +60,14 @@ Practice Questions from Leetcode
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/mohitpande06/Practice_leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/mohitpande06/Practice_leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/mohitpande06/Practice_leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
