@@ -32,6 +32,7 @@ Practice Questions from Leetcode
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mohitpande06/Practice_leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/mohitpande06/Practice_leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohitpande06/Practice_leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mohitpande06/Practice_leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -81,4 +82,12 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mohitpande06/Practice_leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/mohitpande06/Practice_leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/mohitpande06/Practice_leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
