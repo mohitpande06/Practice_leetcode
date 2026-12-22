@@ -9,6 +9,7 @@ Practice Questions from Leetcode
 | [0001-two-sum](https://github.com/mohitpande06/Practice_leetcode/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -23,6 +24,7 @@ Practice Questions from Leetcode
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/mohitpande06/Practice_leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Array
 | Problem Name | Difficulty |
@@ -90,4 +92,16 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/mohitpande06/Practice_leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
