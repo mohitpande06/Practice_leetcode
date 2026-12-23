@@ -8,6 +8,7 @@ Practice Questions from Leetcode
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mohitpande06/Practice_leetcode/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/mohitpande06/Practice_leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
@@ -24,6 +25,7 @@ Practice Questions from Leetcode
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/mohitpande06/Practice_leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/mohitpande06/Practice_leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Array
@@ -54,6 +56,7 @@ Practice Questions from Leetcode
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohitpande06/Practice_leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/mohitpande06/Practice_leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohitpande06/Practice_leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
