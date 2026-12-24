@@ -17,6 +17,7 @@ Practice Questions from Leetcode
 | [0002-add-two-numbers](https://github.com/mohitpande06/Practice_leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
+| [0319-bulb-switcher](https://github.com/mohitpande06/Practice_leetcode/tree/main/0319-bulb-switcher/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,4 +108,8 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/mohitpande06/Practice_leetcode/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
