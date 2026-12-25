@@ -18,6 +18,7 @@ Practice Questions from Leetcode
 | [0007-reverse-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0319-bulb-switcher](https://github.com/mohitpande06/Practice_leetcode/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/mohitpande06/Practice_leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,10 +80,12 @@ Practice Questions from Leetcode
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mohitpande06/Practice_leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/mohitpande06/Practice_leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mohitpande06/Practice_leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/mohitpande06/Practice_leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -112,4 +115,8 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/mohitpande06/Practice_leetcode/tree/main/0319-bulb-switcher/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mohitpande06/Practice_leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
