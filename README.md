@@ -19,6 +19,7 @@ Practice Questions from Leetcode
 | [0013-roman-to-integer](https://github.com/mohitpande06/Practice_leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0319-bulb-switcher](https://github.com/mohitpande06/Practice_leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/mohitpande06/Practice_leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/mohitpande06/Practice_leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,6 +30,7 @@ Practice Questions from Leetcode
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/mohitpande06/Practice_leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohitpande06/Practice_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/mohitpande06/Practice_leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/mohitpande06/Practice_leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Array
 | Problem Name | Difficulty |
@@ -47,6 +49,7 @@ Practice Questions from Leetcode
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3894-traffic-signal-color](https://github.com/mohitpande06/Practice_leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
