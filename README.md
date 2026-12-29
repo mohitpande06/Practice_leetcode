@@ -42,6 +42,7 @@ Practice Questions from Leetcode
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/mohitpande06/Practice_leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/mohitpande06/Practice_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohitpande06/Practice_leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohitpande06/Practice_leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mohitpande06/Practice_leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Simulation
@@ -62,6 +63,7 @@ Practice Questions from Leetcode
 | [0005-longest-palindromic-substring](https://github.com/mohitpande06/Practice_leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mohitpande06/Practice_leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/mohitpande06/Practice_leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohitpande06/Practice_leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mohitpande06/Practice_leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
@@ -122,4 +124,17 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/mohitpande06/Practice_leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohitpande06/Practice_leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohitpande06/Practice_leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohitpande06/Practice_leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohitpande06/Practice_leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
