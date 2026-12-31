@@ -132,6 +132,7 @@ Practice Questions from Leetcode
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/mohitpande06/Practice_leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohitpande06/Practice_leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
