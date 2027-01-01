@@ -142,4 +142,12 @@ Practice Questions from Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohitpande06/Practice_leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/mohitpande06/Practice_leetcode/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/mohitpande06/Practice_leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
